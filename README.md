@@ -2,6 +2,8 @@
 
 A fast, 100% client-side **Corporate Identity Number (CIN)** and **LLP Identification Number (LLPIN)** validator and decoder built for Indian CAs, company secretaries, lawyers, and business owners.
 
+**Live demo:** https://filesure-cin-checker-ruddy.vercel.app/
+
 ## Features
 
 - **Bulk Paste & File Upload**: Paste any number of CINs or LLPINs (one per line) or upload `.txt` / `.csv` files.
